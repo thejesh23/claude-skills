@@ -1,6 +1,6 @@
 ---
 description: Build a comprehensive onboarding program that accelerates new hire productivity.
-argument-hint: [role, team size, current onboarding challenges]
+argument-hint: "[role, team size, current onboarding challenges]"
 ---
 
 Chain these steps:

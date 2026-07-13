@@ -1,6 +1,6 @@
 ---
 description: Configure automated quality gates and review infrastructure.
-argument-hint: [language, framework, current tools]
+argument-hint: "[language, framework, current tools]"
 ---
 
 Chain these steps:

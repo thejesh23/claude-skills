@@ -1,6 +1,6 @@
 ---
 description: Create a transparent, strategic roadmap that communicates direction.
-argument-hint: [strategic direction or time period to plan]
+argument-hint: "[strategic direction or time period to plan]"
 ---
 
 Chain these steps:

@@ -1,6 +1,6 @@
 ---
 description: Identify bottlenecks and plan data-driven process improvements.
-argument-hint: [bottleneck area, team size, metrics available]
+argument-hint: "[bottleneck area, team size, metrics available]"
 ---
 
 Chain these steps:

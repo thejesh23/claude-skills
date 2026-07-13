@@ -1,6 +1,6 @@
 ---
 description: Identify and visualize dependencies across teams and projects to prevent blocked work.
-argument-hint: [list of initiatives or epics]
+argument-hint: "[list of initiatives or epics]"
 ---
 
 Chain these steps:

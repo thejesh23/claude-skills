@@ -1,6 +1,6 @@
 ---
 description: Apply all SOLID principles systematically using solid-principles, interface-design, and function-design skills.
-argument-hint: [code-block or file-path]
+argument-hint: "[code-block or file-path]"
 ---
 
 Chain these steps:

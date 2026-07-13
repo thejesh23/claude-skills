@@ -1,6 +1,6 @@
 ---
 description: Plan safe deployment strategy with monitoring and rollback capability.
-argument-hint: [system-description or risk-tolerance]
+argument-hint: "[system-description or risk-tolerance]"
 ---
 
 Chain these steps:

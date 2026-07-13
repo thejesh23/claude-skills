@@ -1,6 +1,6 @@
 ---
 description: Score and rank backlog items using multiple prioritization frameworks.
-argument-hint: [backlog to prioritize or strategic focus]
+argument-hint: "[backlog to prioritize or strategic focus]"
 ---
 
 Chain these steps:

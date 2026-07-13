@@ -1,6 +1,6 @@
 ---
 description: Conduct post-incident review and document findings, root causes, and preventive measures.
-argument-hint: [incident summary or investigation report]
+argument-hint: "[incident summary or investigation report]"
 ---
 
 # Write Postmortem Command

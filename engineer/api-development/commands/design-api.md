@@ -1,6 +1,6 @@
 ---
 description: Complete REST/GraphQL API design with schema and resource modeling.
-argument-hint: [feature-requirements or data-model]
+argument-hint: "[feature-requirements or data-model]"
 ---
 
 Chain these steps:

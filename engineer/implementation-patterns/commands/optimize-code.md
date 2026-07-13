@@ -1,6 +1,6 @@
 ---
 description: Analyze algorithms and choose optimal implementation for performance.
-argument-hint: [code-block or performance-requirements]
+argument-hint: "[code-block or performance-requirements]"
 ---
 
 Chain these steps:

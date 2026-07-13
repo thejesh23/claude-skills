@@ -1,6 +1,6 @@
 ---
 description: Design investigation task to de-risk major technical decisions.
-argument-hint: [architectural question, uncertainty area, timeline]
+argument-hint: "[architectural question, uncertainty area, timeline]"
 ---
 
 Chain these steps:

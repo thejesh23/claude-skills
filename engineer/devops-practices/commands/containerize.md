@@ -1,6 +1,6 @@
 ---
 description: Create optimized Dockerfile following best practices and security standards.
-argument-hint: [application-type or existing-dockerfile]
+argument-hint: "[application-type or existing-dockerfile]"
 ---
 
 Chain these steps:

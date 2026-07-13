@@ -1,6 +1,6 @@
 ---
 description: Prepare for security audits through evidence gathering and control verification.
-argument-hint: [audit type: internal, external, soc2, iso27001]
+argument-hint: "[audit type: internal, external, soc2, iso27001]"
 ---
 
 # Prepare Audit Command

@@ -1,6 +1,6 @@
 ---
 description: Assess technology and position on radar. Create evaluation report.
-argument-hint: [technology name and context]
+argument-hint: "[technology name and context]"
 ---
 
 # Evaluate Technology

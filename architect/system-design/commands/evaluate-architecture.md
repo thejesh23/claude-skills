@@ -1,6 +1,6 @@
 ---
 description: Audit existing architecture for resilience and scalability. Produces recommendations.
-argument-hint: [current system description or architecture diagram]
+argument-hint: "[current system description or architecture diagram]"
 ---
 
 # Evaluate Architecture

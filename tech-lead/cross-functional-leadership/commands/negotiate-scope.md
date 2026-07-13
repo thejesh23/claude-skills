@@ -1,6 +1,6 @@
 ---
 description: Work with product to negotiate achievable scope when capacity is constrained.
-argument-hint: [requested features, team capacity, timeline]
+argument-hint: "[requested features, team capacity, timeline]"
 ---
 
 Chain these steps:

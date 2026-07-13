@@ -1,6 +1,6 @@
 ---
 description: Create test pyramid and coverage strategy for new feature.
-argument-hint: [feature-requirements or design-doc]
+argument-hint: "[feature-requirements or design-doc]"
 ---
 
 Chain these steps:

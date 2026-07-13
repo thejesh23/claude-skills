@@ -1,6 +1,6 @@
 ---
 description: Create comprehensive technical documentation with examples and clear structure.
-argument-hint: [feature or system to document]
+argument-hint: "[feature or system to document]"
 ---
 
 Chain these steps:

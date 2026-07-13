@@ -1,6 +1,6 @@
 ---
 description: Create a 3-12 month technical roadmap aligned with business strategy.
-argument-hint: [business priorities, team constraints, technical debt inventory]
+argument-hint: "[business priorities, team constraints, technical debt inventory]"
 ---
 
 Chain these steps:

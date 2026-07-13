@@ -1,6 +1,6 @@
 ---
 description: Design and implement SIEM rules and detection logic for priority threats.
-argument-hint: [threat list or attack pattern]
+argument-hint: "[threat list or attack pattern]"
 ---
 
 # Design Detections Command

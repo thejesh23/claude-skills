@@ -1,6 +1,6 @@
 ---
 description: Quantify organizational risk from identified threats using likelihood, impact, and risk scoring methodologies.
-argument-hint: [threat list or risk register]
+argument-hint: "[threat list or risk register]"
 ---
 
 # Assess Risk Command

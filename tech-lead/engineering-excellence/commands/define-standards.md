@@ -1,6 +1,6 @@
 ---
 description: Establish coding and engineering standards for the team.
-argument-hint: [language, team maturity, known pain points]
+argument-hint: "[language, team maturity, known pain points]"
 ---
 
 Chain these steps:

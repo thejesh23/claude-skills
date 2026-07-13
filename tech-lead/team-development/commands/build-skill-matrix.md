@@ -1,6 +1,6 @@
 ---
 description: Create a skill matrix that maps team capabilities and identifies development gaps.
-argument-hint: [team members, critical skills]
+argument-hint: "[team members, critical skills]"
 ---
 
 Chain these steps:

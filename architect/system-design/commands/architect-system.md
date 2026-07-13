@@ -1,6 +1,6 @@
 ---
 description: Design complete system architecture from requirements. Produces C4 diagrams, bounded contexts, and integration specifications.
-argument-hint: [problem statement or requirements document]
+argument-hint: "[problem statement or requirements document]"
 ---
 
 # Architect System

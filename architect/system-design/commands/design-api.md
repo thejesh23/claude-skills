@@ -1,6 +1,6 @@
 ---
 description: Create API gateway and service contract specifications. Design scalable APIs.
-argument-hint: [backend services or existing API]
+argument-hint: "[backend services or existing API]"
 ---
 
 # Design API

@@ -1,6 +1,6 @@
 ---
 description: Plan scaling strategy for growth. Model infrastructure and cost implications.
-argument-hint: [current system and growth rate]
+argument-hint: "[current system and growth rate]"
 ---
 
 # Design for Scale

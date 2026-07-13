@@ -1,6 +1,6 @@
 ---
 description: Evaluate system across all quality attributes and identify improvement priorities.
-argument-hint: [system description and metrics]
+argument-hint: "[system description and metrics]"
 ---
 
 # Assess Quality

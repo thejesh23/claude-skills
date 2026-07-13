@@ -1,6 +1,6 @@
 ---
 description: System design combining multiple patterns (concurrency, state, reactive, etc.).
-argument-hint: [system-requirements or design-challenge]
+argument-hint: "[system-requirements or design-challenge]"
 ---
 
 Chain these steps:

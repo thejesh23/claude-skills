@@ -1,6 +1,6 @@
 ---
 description: Translate strategy into OKRs that drive execution and alignment.
-argument-hint: [strategic direction or business goals]
+argument-hint: "[strategic direction or business goals]"
 ---
 
 Chain these steps:

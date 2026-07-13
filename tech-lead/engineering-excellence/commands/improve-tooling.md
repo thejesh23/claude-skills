@@ -1,6 +1,6 @@
 ---
 description: Evaluate and recommend tooling improvements for team productivity.
-argument-hint: [problem area, current tools, team feedback]
+argument-hint: "[problem area, current tools, team feedback]"
 ---
 
 Chain these steps:

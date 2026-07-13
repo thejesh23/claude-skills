@@ -1,6 +1,6 @@
 ---
 description: Conduct data classification and define protection requirements for each classification level.
-argument-hint: [data inventory or system inventory]
+argument-hint: "[data inventory or system inventory]"
 ---
 
 # Classify Data Command

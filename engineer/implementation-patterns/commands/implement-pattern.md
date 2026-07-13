@@ -1,6 +1,6 @@
 ---
 description: Choose and implement appropriate design pattern for the problem.
-argument-hint: [problem-description or code-context]
+argument-hint: "[problem-description or code-context]"
 ---
 
 Chain these steps:

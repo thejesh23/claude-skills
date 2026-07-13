@@ -1,6 +1,6 @@
 ---
 description: Create and structure a mentoring relationship with clear goals and milestones.
-argument-hint: [mentor/mentee pair, skill gaps, career goals]
+argument-hint: "[mentor/mentee pair, skill gaps, career goals]"
 ---
 
 Chain these steps:

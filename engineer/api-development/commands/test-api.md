@@ -1,6 +1,6 @@
 ---
 description: Design comprehensive API testing strategy including contracts and integration tests.
-argument-hint: [api-schema or existing-api]
+argument-hint: "[api-schema or existing-api]"
 ---
 
 Chain these steps:

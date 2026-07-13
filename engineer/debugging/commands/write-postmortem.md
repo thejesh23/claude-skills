@@ -1,6 +1,6 @@
 ---
 description: Comprehensive postmortem with timeline, RCA, prevention, and action items.
-argument-hint: [incident-summary or timeline-notes]
+argument-hint: "[incident-summary or timeline-notes]"
 ---
 
 Chain these steps:

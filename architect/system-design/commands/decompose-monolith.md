@@ -1,6 +1,6 @@
 ---
 description: Assess monolith and plan migration to services. Provides step-by-step extraction roadmap.
-argument-hint: [monolith description or codebase analysis]
+argument-hint: "[monolith description or codebase analysis]"
 ---
 
 # Decompose Monolith

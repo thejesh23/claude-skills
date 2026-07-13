@@ -1,6 +1,6 @@
 ---
 description: Develop phased migration strategy with risk mitigation.
-argument-hint: [current system and target architecture]
+argument-hint: "[current system and target architecture]"
 ---
 
 # Plan Migration

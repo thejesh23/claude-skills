@@ -1,6 +1,6 @@
 ---
 description: Establish review health metrics and dashboard for tracking process improvement.
-argument-hint: [git platform, review tools, current concerns]
+argument-hint: "[git platform, review tools, current concerns]"
 ---
 
 Chain these steps:

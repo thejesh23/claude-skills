@@ -1,6 +1,6 @@
 ---
 description: Facilitate alignment between engineering and other functions (product, design, stakeholders).
-argument-hint: [teams involved, decision needed, timeline]
+argument-hint: "[teams involved, decision needed, timeline]"
 ---
 
 Chain these steps:

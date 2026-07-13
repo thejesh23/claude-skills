@@ -1,6 +1,6 @@
 ---
 description: Create team charter defining working agreements, values, and norms.
-argument-hint: [team composition, team stage, known dysfunction]
+argument-hint: "[team composition, team stage, known dysfunction]"
 ---
 
 Chain these steps:

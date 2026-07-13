@@ -1,6 +1,6 @@
 ---
 description: Document and prioritize riskiest assumptions before building.
-argument-hint: [strategy or feature area with assumptions]
+argument-hint: "[strategy or feature area with assumptions]"
 ---
 
 Chain these steps:

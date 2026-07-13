@@ -1,6 +1,6 @@
 ---
 description: Conduct a comprehensive security code review examining OWASP Top 10, secure coding patterns, input validation, and cryptography.
-argument-hint: [code files or codebase path]
+argument-hint: "[code files or codebase path]"
 ---
 
 # Review Security Command

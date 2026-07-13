@@ -1,6 +1,6 @@
 ---
 description: Analyze trade-offs between competing priorities and features.
-argument-hint: [features or initiatives to compare]
+argument-hint: "[features or initiatives to compare]"
 ---
 
 Chain these steps:

@@ -1,6 +1,6 @@
 ---
 description: Write a comprehensive RFC that drives collaborative technical decisions.
-argument-hint: [decision scope, stakeholders, timeline]
+argument-hint: "[decision scope, stakeholders, timeline]"
 ---
 
 Chain these steps:

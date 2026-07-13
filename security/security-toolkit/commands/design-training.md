@@ -1,6 +1,6 @@
 ---
 description: Design and deliver security awareness training program for employees.
-argument-hint: [target audience: all-employees, developers, executives]
+argument-hint: "[target audience: all-employees, developers, executives]"
 ---
 
 # Design Training Command

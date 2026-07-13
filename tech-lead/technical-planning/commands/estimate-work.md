@@ -1,6 +1,6 @@
 ---
 description: Estimate a feature or epic and surface hidden risks.
-argument-hint: [feature description or epic name]
+argument-hint: "[feature description or epic name]"
 ---
 
 Chain these steps:

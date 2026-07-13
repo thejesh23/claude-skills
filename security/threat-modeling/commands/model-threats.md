@@ -1,6 +1,6 @@
 ---
 description: Conduct comprehensive threat modeling using STRIDE, attack trees, and risk scoring on a system design or architecture.
-argument-hint: [system name, brief architecture description]
+argument-hint: "[system name, brief architecture description]"
 ---
 
 # Model Threats Command

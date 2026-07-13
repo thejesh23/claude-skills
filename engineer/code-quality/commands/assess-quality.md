@@ -1,6 +1,6 @@
 ---
 description: Full quality assessment combining code-complexity-analysis, naming-conventions, and error-handling-patterns.
-argument-hint: [code-block or file-path]
+argument-hint: "[code-block or file-path]"
 ---
 
 Chain these steps:

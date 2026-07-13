@@ -1,6 +1,6 @@
 ---
 description: Audit authentication and authorization implementation for compliance with secure design principles.
-argument-hint: [authentication code or system description]
+argument-hint: "[authentication code or system description]"
 ---
 
 # Audit Auth Command

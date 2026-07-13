@@ -1,6 +1,6 @@
 ---
 description: Plan safe schema migration with backward compatibility and rollback strategy.
-argument-hint: [migration-requirement or schema-change]
+argument-hint: "[migration-requirement or schema-change]"
 ---
 
 Chain these steps:

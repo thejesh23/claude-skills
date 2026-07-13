@@ -1,6 +1,6 @@
 ---
 description: Execute comprehensive security testing including SAST, DAST, and penetration testing.
-argument-hint: [application URL or codebase path]
+argument-hint: "[application URL or codebase path]"
 ---
 
 # Test Security Command

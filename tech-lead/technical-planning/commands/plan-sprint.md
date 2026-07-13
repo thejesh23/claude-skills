@@ -1,6 +1,6 @@
 ---
 description: Run a complete sprint planning process from capacity to commitment.
-argument-hint: [team size, sprint length, business priorities]
+argument-hint: "[team size, sprint length, business priorities]"
 ---
 
 Chain these steps:

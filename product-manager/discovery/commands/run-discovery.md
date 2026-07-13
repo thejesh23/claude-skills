@@ -1,6 +1,6 @@
 ---
 description: Execute a complete discovery sprint to identify and validate problems.
-argument-hint: [problem area or opportunity to explore]
+argument-hint: "[problem area or opportunity to explore]"
 ---
 
 Chain these steps:

@@ -1,6 +1,6 @@
 ---
 description: Generate comprehensive API documentation from schema with examples and guidance.
-argument-hint: [api-schema or openapi-spec]
+argument-hint: "[api-schema or openapi-spec]"
 ---
 
 Chain these steps:

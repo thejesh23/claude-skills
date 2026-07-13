@@ -1,6 +1,6 @@
 ---
 description: Implement infrastructure hardening recommendations including OS patching, configuration, and segmentation.
-argument-hint: [infrastructure inventory or server list]
+argument-hint: "[infrastructure inventory or server list]"
 ---
 
 # Harden Infrastructure Command

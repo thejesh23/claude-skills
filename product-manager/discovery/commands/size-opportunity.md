@@ -1,6 +1,6 @@
 ---
 description: Quantify the market size and financial opportunity of a problem.
-argument-hint: [problem or opportunity to size]
+argument-hint: "[problem or opportunity to size]"
 ---
 
 Chain these steps:

@@ -1,6 +1,6 @@
 ---
 description: Compare design options systematically using weighted decision matrix.
-argument-hint: [options and evaluation criteria]
+argument-hint: "[options and evaluation criteria]"
 ---
 
 # Trade-Off Matrix

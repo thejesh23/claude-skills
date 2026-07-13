@@ -1,6 +1,6 @@
 ---
 description: Audit API design, authentication, rate limiting, and input validation for security gaps.
-argument-hint: [API specification (OpenAPI/Swagger) or endpoint list]
+argument-hint: "[API specification (OpenAPI/Swagger) or endpoint list]"
 ---
 
 # Review API Security Command

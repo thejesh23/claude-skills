@@ -1,6 +1,6 @@
 ---
 description: Check code coverage and use mutation testing to verify test quality.
-argument-hint: [coverage-report or code-file]
+argument-hint: "[coverage-report or code-file]"
 ---
 
 Chain these steps:

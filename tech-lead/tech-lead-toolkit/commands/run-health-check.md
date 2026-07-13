@@ -1,6 +1,6 @@
 ---
 description: Assess team health across engagement, velocity, and psychological safety.
-argument-hint: [team size, recent changes, known concerns]
+argument-hint: "[team size, recent changes, known concerns]"
 ---
 
 Chain these steps:

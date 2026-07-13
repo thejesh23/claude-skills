@@ -1,6 +1,6 @@
 ---
 description: Assess cloud infrastructure security posture against cloud-specific controls and best practices.
-argument-hint: [cloud provider: aws/azure/gcp, account id or subscription id]
+argument-hint: "[cloud provider: aws/azure/gcp, account id or subscription id]"
 ---
 
 # Audit Cloud Command

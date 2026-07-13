@@ -1,6 +1,6 @@
 ---
 description: Plan release with versioning, deployment, and rollback strategy.
-argument-hint: [release scope, deployment target, risk level]
+argument-hint: "[release scope, deployment target, risk level]"
 ---
 
 Chain these steps:

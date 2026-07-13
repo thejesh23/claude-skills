@@ -1,6 +1,6 @@
 ---
 description: Document and justify architectural decision using ADR format and trade-off analysis.
-argument-hint: [decision context and options]
+argument-hint: "[decision context and options]"
 ---
 
 # Make Decision

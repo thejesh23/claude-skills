@@ -1,6 +1,6 @@
 ---
 description: Full integration test plan for multi-component systems.
-argument-hint: [system-design or component-list]
+argument-hint: "[system-design or component-list]"
 ---
 
 Chain these steps:

@@ -1,6 +1,6 @@
 ---
 description: Plan and execute tabletop exercises to test incident response procedures and team readiness.
-argument-hint: [scenario type: ransomware, data-breach, ddos, supply-chain]
+argument-hint: "[scenario type: ransomware, data-breach, ddos, supply-chain]"
 ---
 
 # Run Tabletop Command

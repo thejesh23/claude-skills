@@ -1,6 +1,6 @@
 ---
 description: Assess organizational compliance against key regulatory frameworks (GDPR, SOC2, PCI-DSS, ISO 27001).
-argument-hint: [framework: gdpr, soc2, pci-dss, hipaa, or iso27001]
+argument-hint: "[framework: gdpr, soc2, pci-dss, hipaa, or iso27001]"
 ---
 
 # Assess Compliance Command

@@ -1,6 +1,6 @@
 ---
 description: Design and write unit tests using TDD workflow (Red-Green-Refactor).
-argument-hint: [feature-description or code-block]
+argument-hint: "[feature-description or code-block]"
 ---
 
 Chain these steps:

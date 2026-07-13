@@ -1,6 +1,6 @@
 ---
 description: Conduct forensic investigation of suspected breaches including evidence collection and timeline reconstruction.
-argument-hint: [affected system or incident details]
+argument-hint: "[affected system or incident details]"
 ---
 
 # Investigate Breach Command

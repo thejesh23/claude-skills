@@ -1,6 +1,6 @@
 ---
 description: Safe refactoring combining refactoring-catalog and dependency-injection patterns.
-argument-hint: [code-block or file-path]
+argument-hint: "[code-block or file-path]"
 ---
 
 Chain these steps:

@@ -1,6 +1,6 @@
 ---
 description: Run retrospective that surfaces improvements without blame.
-argument-hint: [sprint/quarter, team size, known issues]
+argument-hint: "[sprint/quarter, team size, known issues]"
 ---
 
 Chain these steps:

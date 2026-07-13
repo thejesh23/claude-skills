@@ -1,6 +1,6 @@
 ---
 description: Establish comprehensive code review standards for your team.
-argument-hint: [team size, code domain, known pain points]
+argument-hint: "[team size, code domain, known pain points]"
 ---
 
 Chain these steps:

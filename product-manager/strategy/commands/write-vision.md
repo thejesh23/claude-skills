@@ -1,6 +1,6 @@
 ---
 description: Create an inspiring product vision that aligns teams and stakeholders.
-argument-hint: [current product or market domain]
+argument-hint: "[current product or market domain]"
 ---
 
 Chain these steps:

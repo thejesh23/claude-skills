@@ -1,6 +1,6 @@
 ---
 description: Establish vulnerability management program with scanning, prioritization, and tracking.
-argument-hint: [asset inventory or scanning target]
+argument-hint: "[asset inventory or scanning target]"
 ---
 
 # Manage Vulnerabilities Command

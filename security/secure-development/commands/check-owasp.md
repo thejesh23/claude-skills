@@ -1,6 +1,6 @@
 ---
 description: Check application against OWASP Top 10 and identify gaps in critical security controls.
-argument-hint: [application name or codebase]
+argument-hint: "[application name or codebase]"
 ---
 
 # Check OWASP Command

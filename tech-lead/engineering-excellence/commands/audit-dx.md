@@ -1,6 +1,6 @@
 ---
 description: Identify developer experience friction points and plan improvements.
-argument-hint: [team pain points, tools in use, development environment]
+argument-hint: "[team pain points, tools in use, development environment]"
 ---
 
 Chain these steps:

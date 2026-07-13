@@ -1,6 +1,6 @@
 ---
 description: Define team git workflow, code review process, and development procedures.
-argument-hint: [team-size or current-process]
+argument-hint: "[team-size or current-process]"
 ---
 
 Chain these steps:

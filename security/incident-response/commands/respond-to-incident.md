@@ -1,6 +1,6 @@
 ---
 description: Execute incident response procedures including assessment, containment, communication, and recovery.
-argument-hint: [incident description or ticket id]
+argument-hint: "[incident description or ticket id]"
 ---
 
 # Respond to Incident Command

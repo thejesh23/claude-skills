@@ -1,6 +1,6 @@
 ---
 description: Analyze the attack surface to identify exposed components, entry points, and potential attack vectors.
-argument-hint: [system name or API endpoint list]
+argument-hint: "[system name or API endpoint list]"
 ---
 
 # Analyze Attack Surface Command

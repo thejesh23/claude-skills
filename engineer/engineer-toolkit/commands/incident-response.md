@@ -1,6 +1,6 @@
 ---
 description: Start incident response with severity classification, role assignment, and action plan.
-argument-hint: [symptom-description or alert-type]
+argument-hint: "[symptom-description or alert-type]"
 ---
 
 Chain these steps:

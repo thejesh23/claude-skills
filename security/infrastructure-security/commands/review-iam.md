@@ -1,6 +1,6 @@
 ---
 description: Audit IAM policies and roles for least-privilege design and excessive permissions.
-argument-hint: [cloud provider or IAM policy list]
+argument-hint: "[cloud provider or IAM policy list]"
 ---
 
 # Review IAM Command

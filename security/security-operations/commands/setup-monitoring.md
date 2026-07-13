@@ -1,6 +1,6 @@
 ---
 description: Design and deploy security monitoring infrastructure including SIEM, logging, and alerting.
-argument-hint: [log sources or infrastructure]
+argument-hint: "[log sources or infrastructure]"
 ---
 
 # Setup Monitoring Command

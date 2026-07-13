@@ -1,6 +1,6 @@
 ---
 description: Design CI/CD pipeline for the project with stages, quality gates, and automation.
-argument-hint: [project-description or current-process]
+argument-hint: "[project-description or current-process]"
 ---
 
 Chain these steps:

@@ -1,6 +1,6 @@
 ---
 description: Analyze slow queries, identify missing indexes, and rewrite queries for performance.
-argument-hint: [slow-query or query-list]
+argument-hint: "[slow-query or query-list]"
 ---
 
 Chain these steps:

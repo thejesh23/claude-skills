@@ -1,6 +1,6 @@
 ---
 description: Systematic debugging combining log analysis and performance profiling.
-argument-hint: [error-message or symptom-description]
+argument-hint: "[error-message or symptom-description]"
 ---
 
 Chain these steps:

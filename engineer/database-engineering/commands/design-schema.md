@@ -1,6 +1,6 @@
 ---
 description: Design database schema for new feature with normalization and constraints.
-argument-hint: [feature-requirements or data-model]
+argument-hint: "[feature-requirements or data-model]"
 ---
 
 Chain these steps:

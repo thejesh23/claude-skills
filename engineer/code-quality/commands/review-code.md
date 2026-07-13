@@ -1,6 +1,6 @@
 ---
 description: Comprehensive code review combining clean-code-review and code-smell-detector.
-argument-hint: [code-block or file-path]
+argument-hint: "[code-block or file-path]"
 ---
 
 Chain these steps:

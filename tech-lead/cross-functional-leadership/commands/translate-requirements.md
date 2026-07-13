@@ -1,6 +1,6 @@
 ---
 description: Convert technical constraints and risks into business impact language.
-argument-hint: [technical constraint, audience, business context]
+argument-hint: "[technical constraint, audience, business context]"
 ---
 
 Chain these steps:

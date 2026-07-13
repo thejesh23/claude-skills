@@ -1,6 +1,6 @@
 ---
 description: Scan application dependencies for known vulnerabilities and create remediation roadmap.
-argument-hint: [project path or package.json/requirements.txt/pom.xml]
+argument-hint: "[project path or package.json/requirements.txt/pom.xml]"
 ---
 
 # Scan Dependencies Command

@@ -1,6 +1,6 @@
 ---
 description: Establish security champion program with training, feedback channels, and incentives.
-argument-hint: [target teams or departments]
+argument-hint: "[target teams or departments]"
 ---
 
 # Launch Champion Program Command

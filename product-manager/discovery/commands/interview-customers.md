@@ -1,6 +1,6 @@
 ---
 description: Design and conduct structured customer interviews to understand problems deeply.
-argument-hint: [customer segment to interview or problem area]
+argument-hint: "[customer segment to interview or problem area]"
 ---
 
 Chain these steps:

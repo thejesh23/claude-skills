@@ -1,6 +1,6 @@
 ---
 description: Systematically evaluate and recommend technology choices.
-argument-hint: [problem domain, candidate technologies, current stack]
+argument-hint: "[problem domain, candidate technologies, current stack]"
 ---
 
 Chain these steps:

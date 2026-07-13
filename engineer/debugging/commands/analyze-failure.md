@@ -1,6 +1,6 @@
 ---
 description: Root cause analysis using 5 Whys and fishbone diagrams.
-argument-hint: [failure-description or incident-report]
+argument-hint: "[failure-description or incident-report]"
 ---
 
 Chain these steps:

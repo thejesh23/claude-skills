@@ -1,6 +1,6 @@
 ---
 description: Identify and document trust boundaries in the architecture, showing where privilege levels, security contexts, or threat models change.
-argument-hint: [system architecture or component list]
+argument-hint: "[system architecture or component list]"
 ---
 
 # Map Trust Boundaries Command

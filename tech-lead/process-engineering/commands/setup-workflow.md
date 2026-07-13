@@ -1,6 +1,6 @@
 ---
 description: Design and document comprehensive development workflow.
-argument-hint: [team size, deploy frequency, current workflow pain points]
+argument-hint: "[team size, deploy frequency, current workflow pain points]"
 ---
 
 Chain these steps:

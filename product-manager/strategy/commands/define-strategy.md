@@ -1,6 +1,6 @@
 ---
 description: Develop a comprehensive product strategy aligned to vision and market.
-argument-hint: [current market position or strategic challenge]
+argument-hint: "[current market position or strategic challenge]"
 ---
 
 Chain these steps:
